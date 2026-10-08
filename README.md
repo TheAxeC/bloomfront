@@ -6,6 +6,33 @@ An isometric real-time strategy game that fits in 13 kilobytes, built for [js13k
 
 Open `index.html` in any modern browser. Nothing to install, nothing to build, no server needed.
 
+## Result
+
+Ranked 90th of 299 games in [js13kGames 2026](https://js13kgames.com/2026/games/bloomfront), with 19.41 points against a best of 24.18. The package is 12,554 bytes. Players gave it an average rating of 4.01 (17 ratings).
+
+| Criterion | Rank | Score | Best score |
+|---|---|---|---|
+| Innovation | 52 | 3.41 | 4.27 |
+| Gameplay | 90 | 3.18 | 4.18 |
+| Graphics | 93 | 3.47 | 4.63 |
+| Efficiency | 94 | 2.41 | 3.72 |
+| Size | 115 of 317 | 12,554 bytes | |
+| Audio | 130 of 275 | 2.82 | 4.40 |
+| Theme | 131 | 3.35 | 4.56 |
+| Controls | 165 | 3.18 | 4.18 |
+
+Ranks are out of 299 unless stated. From the comments on the entry:
+
+> Younger unicorns may not remember it, but I was there to witness the atrocities that yellow committed on my nascent herd, and the only punishment for such a crime can be aggressive pyramidical expansion! (Dan Prince)
+
+> The whole isometric view is cool, reminds me of populous, the select reminds me of C&C - so a really fun mix. You've managed to pack a lot into 13k. This is the kind of game I could play for hrs. (picosonic)
+
+> The generated terrain looked great, the camera controls worked well, and the procedural graphics came out really well! I also enjoyed reading through the source. (Dan Prince)
+
+> What I really like is that I can just lie back and play this with only one hand, no keyboard needed. The color palette and the whole game are relaxing. (JustGibas)
+
+> I like the world and the AI is pretty good, it gave me a hard time. ... Really good job for such a tiny game! (Rubikou)
+
 ## The game
 
 You lead a herd of unicorns across a continent that has been drained grey. Ground comes back to life wherever your unicorns walk, in your colour. Living ground is your income and the only place you can build, so growing means spreading out across the map.
