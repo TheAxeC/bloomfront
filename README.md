@@ -4,7 +4,7 @@ An isometric real-time strategy game that fits in 13 kilobytes, built for [js13k
 
 ![Three herds fighting over a continent](screenshots/battle.png)
 
-Open `index.html` in any modern browser. Nothing to install, nothing to build, no server needed.
+**[Play it in your browser on itch.io](https://theaxec.itch.io/bloomfront)**, or open `index.html` in any modern browser. Nothing to install, nothing to build, no server needed.
 
 ## Result
 
