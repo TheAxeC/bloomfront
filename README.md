@@ -86,3 +86,5 @@ npm test         runs the checks
 ```
 
 Requires node.
+
+`python3 build/title.py` draws the title on the two images of the itch.io page. It requires Pillow, and the game does not use it.
